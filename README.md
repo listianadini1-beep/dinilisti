@@ -1,0 +1,2 @@
+# dinilisti
+web statis
